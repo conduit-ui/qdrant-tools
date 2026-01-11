@@ -1,0 +1,53 @@
+{
+    "name": "conduit-ui/qdrant-tools",
+    "description": "CLI tools for Qdrant vector database operations - export, import, sync, and management",
+    "keywords": ["qdrant", "vector-database", "cli", "sync", "export", "import", "migration"],
+    "homepage": "https://github.com/conduit-ui/qdrant-tools",
+    "type": "project",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/conduit-ui/qdrant-tools/issues",
+        "source": "https://github.com/conduit-ui/qdrant-tools"
+    },
+    "authors": [
+        {
+            "name": "Jordan Partridge",
+            "email": "jordan@partridge.rocks"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel-zero/framework": "^12.0",
+        "saloonphp/saloon": "^3.14"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.25",
+        "mockery/mockery": "^1.6",
+        "pestphp/pest": "^3.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "bin": ["qdrant"]
+}
